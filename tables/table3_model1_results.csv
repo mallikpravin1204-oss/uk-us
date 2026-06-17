@@ -1,0 +1,4 @@
+,Coefficient,Std Error,t-stat,p-value
+const,0.0001,0.0002,0.5979,0.5499
+us_return_lag1,0.1451,0.014,10.3286,0.0
+Adj R²,0.02609609076219266,,,

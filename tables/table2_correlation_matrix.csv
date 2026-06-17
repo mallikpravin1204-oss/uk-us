@@ -1,0 +1,4 @@
+,uk_return,us_return,us_return_lag1
+uk_return,1.0,0.5536,0.1623
+us_return,0.5536,1.0,-0.1119
+us_return_lag1,0.1623,-0.1119,1.0

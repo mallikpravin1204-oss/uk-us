@@ -1,0 +1,11 @@
+Metric,Value
+Observations,3945.0
+R-squared,0.026343
+Adjusted R-squared,0.026096
+F-statistic,106.680839
+Beta Estimate,0.14509
+Beta Std Error,0.014047
+Beta t-stat,10.328642
+Beta p-value,0.0
+Test Beta=1 t-stat,-60.8593
+Test Beta=1 p-value,0.0
